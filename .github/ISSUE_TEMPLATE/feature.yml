@@ -1,0 +1,17 @@
+name: 💡 功能建议
+description: 想要新功能
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    attributes:
+      label: 使用场景
+      description: 你为什么需要这个？
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 期望的行为
+  - type: textarea
+    attributes:
+      label: 当前的 workaround（可选）
